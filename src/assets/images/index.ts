@@ -1,0 +1,1 @@
+import plus_bg_image from './plus-bg-image.svg'; export { plus_bg_image };
